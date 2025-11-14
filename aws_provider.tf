@@ -5,8 +5,8 @@
 ## this is the way it was done in earlier versions
 
 provider "aws" {
-  region  = "us-east-1"
-  # profile = "dev_admin"
+  region  = "us-east-2"
+  # profile = "rxorse-terraform"
 }
 
 
